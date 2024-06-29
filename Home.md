@@ -5,7 +5,7 @@ Developed a comprehensive database schema with multiple entities such as Users, 
 # ****Project Overview****
 The Interview Management System is designed to streamline interview scheduling and data management processes within an organization. It features a robust database schema integrating 10+ entities, including Users, Roles, Interviews, and Interviewers, ensuring 100% data integrity with primary keys, foreign keys, and constraints, thereby enhancing system reliability. Automated Interview Scheduling through stored procedures eliminates time conflicts and optimizes workflow efficiency.
 
-**** Features****
+** Features**
 - **Robust Database Schema**: Integrates 10+ entities with primary keys, foreign keys, and constraints to ensure data integrity.
 - **Automated Interview Scheduling**: Uses stored procedures to eliminate time conflicts and streamline workflow.
 - **Views for Reporting**: Provides clear overviews of interview schedules and facilitates data retrieval.
