@@ -32,6 +32,8 @@ Clone the Repository using terminal:
 git clone https://github.com/yourusername/Interview-Management-System.git
 ```
 **Usage ** 
+
+
 Database Setup: Execute Database_Schema.sql to create the necessary tables and relationships.
 Stored Procedures: Use Stored_Procedures.sql to implement automated interview scheduling.
 Views: Apply Views.sql to create views for reporting and data retrieval.
