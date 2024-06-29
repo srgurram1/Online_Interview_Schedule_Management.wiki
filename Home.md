@@ -30,7 +30,7 @@ Ensure you have access to a SQL database management system (DBMS) such as MySQL 
 Clone the Repository using terminal:
 ```bash
 git clone https://github.com/yourusername/Interview-Management-System.git
-
+```
 **Usage ** 
 Database Setup: Execute Database_Schema.sql to create the necessary tables and relationships.
 Stored Procedures: Use Stored_Procedures.sql to implement automated interview scheduling.
